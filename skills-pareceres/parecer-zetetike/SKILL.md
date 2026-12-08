@@ -11,6 +11,8 @@ Esta skill junta duas versões anteriores (`parecer-revista-zetetike` e `parecer
 
 Usar para manuscritos submetidos a uma revista, sobretudo a Zetetiké.
 
+**Para quem o parecer é escrito.** O parecer avalia o artigo e segue para o editor, que o lê junto com o manuscrito e faz o seu próprio juízo. Por isso cada crítica tem de ser verificável no texto (apontar onde, com exemplo concreto), para o editor poder conferi-la. Ao mesmo tempo, o parecer é escrito para os autores e tem de os ajudar a melhorar a qualidade do texto e o seu contributo para a Educação Matemática. As duas funções convivem: o juízo é claro e fundamentado, e a proposta é sempre construtiva.
+
 Não usar para:
 - decisões editoriais e cartas do editor (skill `editor-zetetike`);
 - pareceres de qualificação ou defesa de dissertações e teses (skill própria);
@@ -35,9 +37,9 @@ Não usar para:
 Por ordem de importância. Nem todos entram no parecer: escolher os que pesam neste texto.
 
 1. **Coerência entre o que se anuncia e o que se faz.** A metodologia anunciada corresponde ao que é analisado? (ex.: "pesquisa-formação" sem participantes na análise; "documentos ilustrativos" usados como evidência; título "à luz do MTSK" sem uso do modelo; observação anunciada que nunca aparece; planejar uma aula e chamar-lhe pesquisa.)
-2. **O que foi feito, como e por quê (replicabilidade).** Participantes, contexto, recolha das informações, instrumentos, quem analisou, com que critérios, como se trataram os casos ambíguos.
+2. **O que foi feito, como e por quê (replicabilidade).** Participantes, contexto, recolha das informações, instrumentos, quem analisou, com que critérios, como se trataram os casos ambíguos. Critério completo na secção 2.2.
 3. **Escolhas de recorte.** Por que este encontro, estes participantes, estas fontes, estes autores e não outros? Pedir que se justifiquem e que se retomem nas limitações.
-4. **Contributo.** O que o texto acrescenta face aos trabalhos que ele próprio apresenta como antecedentes? O que permite ver que antes não se via? ("Sem isso, a proposta fica plausível, mas não necessária.")
+4. **Argumento principal e contributo.** O argumento central do artigo está claro para o leitor (secção 2.2)? O que o texto acrescenta face aos trabalhos que ele próprio apresenta como antecedentes? O que permite ver que antes não se via? ("Sem isso, a proposta fica plausível, mas não necessária.")
 5. **Das generalidades às especificidades.** Se usa o MTSK (ou outro modelo), fica ao nível dos domínios e subdomínios ou desce às categorias e a descritores do conteúdo do Conhecimento Especializado num tópico concreto? Ponto central para o Miguel.
 6. **Análise ou listagem.** A análise articula os elementos ou só os enumera, quadro a quadro? Relato de projeto ou pesquisa?
 7. **Referencial que sustenta as afirmações.** Significados de referência, critérios, indicadores, fronteiras entre construtos (ex.: KMLS e KoMER; conhecimento e crença).
@@ -56,17 +58,34 @@ Percorrer o manuscrito secção a secção e, para cada uma, avaliar **estrutura
 
 | Secção | Estrutura | Coerência | Contributo |
 |---|---|---|---|
-| **Introdução** | Delimita tema, problema, pergunta e objetivo? Anuncia o percurso? | A pergunta e o objetivo anunciados reaparecem no método, na análise e nas conclusões? | Justifica por que este estudo importa para a Educação Matemática, e não só para o contexto local? |
+| **Introdução** | Delimita tema, problema, pergunta e objetivo? Anuncia o percurso? | A pergunta e o objetivo anunciados reaparecem no método, na análise e nas conclusões? O argumento principal se deixa entrever? | Justifica por que este estudo importa para a Educação Matemática, e não só para o contexto local? |
 | **Referencial teórico** | Tem o que a análise vai usar, ou é uma revisão geral? Os construtos estão definidos? | O que se define aqui é usado depois? Os critérios e indicadores estão aqui ou aparecem só na análise? | Que lugar o texto ocupa face à literatura: replica, aplica, amplia, tensiona? |
-| **Contexto e método** | Participantes, contexto, recolha, critérios, quem analisou, recortes justificados? | O método anunciado é o que sustenta a análise efetiva? Os dados cobrem a pergunta? | Permite que outros reconheçam, discutam ou reutilizem o percurso? |
-| **Análise** | Articula ou enumera? Segue categorias definidas antes? | Cada afirmação está apoiada em dados ou exemplos do texto? A matemática está correta e explorada? | Mostra algo que a literatura de partida não mostrava? |
+| **Contexto e método** | Participantes, contexto, recolha, critérios, quem analisou, recortes justificados? | O método anunciado é o que sustenta a análise efetiva? Os dados cobrem a pergunta? | Um leitor consegue repetir o percurso noutro contexto (critério 2.2.3)? |
+| **Análise** | Articula ou enumera? Segue categorias definidas antes? | O que é produção e o que é evidência está separado (critério 2.2.2)? A matemática está correta e explorada? | Mostra algo que a literatura de partida não mostrava? |
 | **Considerações finais** | Retomam pergunta, resultados, limitações, continuidades? | As conclusões ficam dentro do que a análise sustenta? | Dizem o que muda para a pesquisa, a formação ou a prática? |
 
-Fechar o diagnóstico com **três perguntas ao artigo inteiro**:
+Fechar o diagnóstico com **quatro perguntas ao artigo inteiro**:
 
-1. **O contributo para a Educação Matemática está identificado?** Está dito, e está demonstrado pela análise? Ou é só declarado?
-2. **Se não está, é possível identificá-lo?** Há no texto (nas tarefas, nos dados, nas categorias, no desenho) algo que permita construí-lo? Aplicar a secção 3.4.
-3. **A proposta é necessária ou apenas plausível?** (Ver o teste do Modelo 2.)
+1. **O argumento principal está claro para o leitor?** (Critério 2.2.1.)
+2. **O contributo para a Educação Matemática está claro para o leitor?** Não precisa de estar declarado, mas tem de se deixar ver, e tem de ser sustentado pela análise, não apenas afirmado.
+3. **Se não está, é possível identificá-lo?** Há no texto (nas tarefas, nos dados, nas categorias, no desenho) algo que permita construí-lo? Aplicar a secção 3.4.
+4. **A proposta é necessária ou apenas plausível?** (Ver o teste do Modelo 2.)
+
+### 2.2 Três critérios centrais
+
+**2.2.1 Argumento principal e contributo claros para o leitor.** O texto precisa de ter um argumento principal, explícito ou implícito, e de deixar claro o seu contributo para a Educação Matemática. O contributo não tem de vir anunciado numa frase ("o contributo deste artigo é…"), mas o leitor tem de conseguir reconhecê-lo depois de ler.
+- *Teste prático:* antes de escrever o parecer, formular o argumento principal numa frase e o contributo noutra, a partir da introdução, da análise e das conclusões. Registar as duas frases no comentário do Word ao Miguel. Se não for possível formulá-las, ou se a introdução, a análise e as conclusões levarem a frases diferentes, esse é um achado do parecer: o texto tem de deixar o argumento mais claro. Não o suprir com a leitura generosa do revisor.
+- Quando o argumento está implícito mas dá para reconstruir, o parecer diz como o reconstruiu ("li o argumento central como…") e pergunta se é esse, para os autores o poderem tornar visível.
+
+**2.2.2 Evidência não é produção.** A análise tem de identificar a partir de que evidências é feita. Colocar produções dos participantes, transcrições, registos de aula ou resoluções não basta: a produção é o material, a evidência é o que nesse material sustenta uma afirmação, segundo um critério explícito.
+- Verificar: para cada afirmação importante da análise, o texto diz **o que** na produção a sustenta e **com que critério** (categoria, indicador, descritor do referencial) o lê assim? Ou deixa ao leitor a tarefa de ver o que o autor vê?
+- Verificar também o inverso: afirmações sem nenhuma produção que as sustente, e produções ilustrativas usadas como se fossem evidência.
+- Saída propositiva típica: sugerir um quadro que associe, para cada afirmação, a passagem da produção, o critério e a leitura feita; ou escolher um ou dois excertos e analisá-los em profundidade, em vez de apresentar muitos sem análise.
+
+**2.2.3 Replicabilidade.** A metodologia tem de ser descrita de modo que o Miguel, ou qualquer leitor, consiga repetir exatamente o que foi feito, como foi feito e por que foi feito, noutro contexto, sabendo que os resultados poderão ser diferentes porque as informações serão outras. Replicar o percurso, não os resultados.
+- Verificar: quem são os participantes e como foram selecionados; em que contexto; que informações foram recolhidas, com que instrumentos, quando e quantas vezes; quem as analisou, com que critérios e categorias, em que ordem; como se trataram os casos ambíguos; por que cada escolha foi feita assim e não de outro modo.
+- Em estudos teóricos, ensaios e análises documentais, a replicabilidade aplica-se às **fontes e aos critérios**: como foram escolhidas as fontes, com que critério de inclusão e exclusão, como foram lidas e analisadas. A exigência de "repetir exatamente" tem de ser adaptada ao tipo de texto, sem ser dispensada.
+- Saída propositiva típica: indicar a ordem em que os passos poderiam ser descritos, o que falta em cada um, e se um quadro ou um fluxo do procedimento ajudaria.
 
 ## 3. Contributo propositivo (o que esta skill acrescenta)
 
@@ -181,7 +200,7 @@ Segunda parte do documento, depois dos comentários aos autores. Formato: "Recom
 
 1. Não há frase inicial descritiva nem parágrafo-síntese final.
 2. Um problema por parágrafo; cada problema tem sugestão ancorada no texto.
-3. O diagnóstico por secção (2.1) foi feito e o contributo para a Educação Matemática foi avaliado. O parecer é propositivo, inclusive na rejeição, e as propostas respeitam as secções 3.2 e 3.4 (ancoradas no texto, formuladas como hipótese, sem contradizer a crítica, sem referências inventadas, limites de número respeitados).
+3. O diagnóstico por secção (2.1) foi feito. O argumento principal e o contributo foram formulados em duas frases (2.2.1); evidência e produção foram distinguidas na análise (2.2.2); a replicabilidade foi testada (2.2.3). Cada crítica aponta onde no manuscrito, para o editor a poder verificar. O parecer é propositivo, inclusive na rejeição, e as propostas respeitam as secções 3.2 e 3.4 (ancoradas no texto, formuladas como hipótese, sem contradizer a crítica, sem referências inventadas, limites de número respeitados).
 4. Nenhum autor citado no manuscrito é nomeado fora das duas exceções.
 5. Fecho A ou B completo; parágrafo formal geral.
 6. A viragem da abertura e as frases de repertório não repetem as dos pareceres anteriores nem dos modelos.
