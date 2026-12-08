@@ -1,11 +1,11 @@
 ---
 name: parecer-zetetike
-description: Escreve pareceres de revisão por pares de manuscritos submetidos à Zetetiké (e revistas afins) na voz do Miguel Ribeiro, em prosa (ou por itens, se pedido), com recomendação de aceitar, aceitar com alterações menores ou maiores, ou rejeitar, comentário ao editor e ideias propositivas para melhorar o artigo. Entrega em Word com notas ao Miguel em comentários. Usar sempre que o Miguel pedir "faz o parecer", "parecer em pontos", "o que é preciso melhorar neste artigo" ou "reescreve este parecer mais como eu escreveria".
+description: Escreve pareceres de revisão por pares de manuscritos submetidos à Zetetiké (e revistas afins) na voz do Miguel Ribeiro, em prosa (ou por itens, se pedido), com recomendação de aceitar, aceitar com alterações menores ou maiores, ou rejeitar, comentário ao editor diagnóstico por secção e propostas para melhorar o artigo, também nas rejeições. Entrega em Word com notas ao Miguel em comentários. Usar sempre que o Miguel pedir "faz o parecer", "parecer em pontos", "o que é preciso melhorar neste artigo" ou "reescreve este parecer mais como eu escreveria".
 ---
 
 # Parecer de revisão por pares na voz do Miguel Ribeiro (Zetetiké)
 
-Esta skill junta duas versões anteriores (`parecer-revista-zetetike` e `parecer-zetetike`) e acrescenta uma camada própria: **propor, sempre que possível, caminhos concretos para melhorar o artigo** (secção 3).
+Esta skill junta duas versões anteriores (`parecer-revista-zetetike` e `parecer-zetetike`) e acrescenta duas camadas próprias: um **diagnóstico por secção do manuscrito** (secção 2.1) e a regra de que **o parecer é sempre propositivo, inclusive quando a recomendação é rejeitar** (secção 3).
 
 ## Quando usar e quando não usar
 
@@ -50,9 +50,27 @@ Por ordem de importância. Nem todos entram no parecer: escolher os que pesam ne
 
 Movimento transversal: ligar a crítica a implicações mais amplas quando fizer sentido (muita pesquisa e pouco impacto na formação e na prática; tensão entre o papel e o conhecimento do matemático e o do formador de professores de matemática).
 
+### 2.1 Diagnóstico por secção (passo obrigatório, antes de escrever)
+
+Percorrer o manuscrito secção a secção e, para cada uma, avaliar **estrutura, coerência e contributo**. Isto é o material de trabalho: não aparece no parecer como tabela. O resultado entra no parecer em prosa (só o que pesa) e, resumido, num comentário do Word ao Miguel no título.
+
+| Secção | Estrutura | Coerência | Contributo |
+|---|---|---|---|
+| **Introdução** | Delimita tema, problema, pergunta e objetivo? Anuncia o percurso? | A pergunta e o objetivo anunciados reaparecem no método, na análise e nas conclusões? | Justifica por que este estudo importa para a Educação Matemática, e não só para o contexto local? |
+| **Referencial teórico** | Tem o que a análise vai usar, ou é uma revisão geral? Os construtos estão definidos? | O que se define aqui é usado depois? Os critérios e indicadores estão aqui ou aparecem só na análise? | Que lugar o texto ocupa face à literatura: replica, aplica, amplia, tensiona? |
+| **Contexto e método** | Participantes, contexto, recolha, critérios, quem analisou, recortes justificados? | O método anunciado é o que sustenta a análise efetiva? Os dados cobrem a pergunta? | Permite que outros reconheçam, discutam ou reutilizem o percurso? |
+| **Análise** | Articula ou enumera? Segue categorias definidas antes? | Cada afirmação está apoiada em dados ou exemplos do texto? A matemática está correta e explorada? | Mostra algo que a literatura de partida não mostrava? |
+| **Considerações finais** | Retomam pergunta, resultados, limitações, continuidades? | As conclusões ficam dentro do que a análise sustenta? | Dizem o que muda para a pesquisa, a formação ou a prática? |
+
+Fechar o diagnóstico com **três perguntas ao artigo inteiro**:
+
+1. **O contributo para a Educação Matemática está identificado?** Está dito, e está demonstrado pela análise? Ou é só declarado?
+2. **Se não está, é possível identificá-lo?** Há no texto (nas tarefas, nos dados, nas categorias, no desenho) algo que permita construí-lo? Aplicar a secção 3.4.
+3. **A proposta é necessária ou apenas plausível?** (Ver o teste do Modelo 2.)
+
 ## 3. Contributo propositivo (o que esta skill acrescenta)
 
-Um parecer que só aponta falhas deixa os autores com o trabalho todo e sem direção. A regra é: **cada problema que entra no parecer traz uma saída**, e, quando o texto o permitir, o parecer traz também **uma ou duas ideias que melhoram o artigo para além de corrigir falhas**.
+**Regra: o parecer é sempre propositivo, em todas as recomendações, incluindo rejeitar.** Um parecer que só aponta falhas deixa os autores com o trabalho todo e sem direção. A rejeição diz com clareza que o texto não pode ser publicado na forma atual, e diz também o que o trabalho poderia vir a ser e por onde começar. Cada problema que entra no parecer traz uma saída, e o parecer traz **pelo menos uma proposta sobre o contributo do artigo**: o que o texto poderia mostrar para a Educação Matemática e que ainda não mostra.
 
 ### 3.1 Tipos de proposta (repertório, não lista a percorrer)
 
@@ -70,16 +88,26 @@ Um parecer que só aponta falhas deixa os autores com o trabalho todo e sem dire
 ### 3.2 Critérios de uma boa proposta
 
 1. **Ancorada no manuscrito**: aponta uma tarefa, um quadro, uma passagem ou um exemplo concreto do texto. Sugestão que serviria a qualquer artigo é lero-lero.
-2. **Executável numa revisão**: os autores conseguem fazê-la sem reconstruir o estudo. Exceção: na rejeição, dizer o que o trabalho precisaria para vir a ser publicável.
+2. **Executável**: nas recomendações de aceitar, os autores conseguem fazê-la numa revisão sem reconstruir o estudo. Na rejeição, a proposta pode pedir mais (outro recorte, dados, outro gênero), desde que diga com clareza o caminho para o trabalho vir a ser publicável.
 3. **Proporcional ao estatuto do problema**: separar o que é condição para a publicação do que é ganho opcional. A ideia opcional diz-se como opcional ("não é condição, mas talvez ajude…").
-4. **No tom de convite**: "Sugiro", "talvez colocar um quadro… ajude", "seria interessante". Nada de ordens.
-5. **Não substituir os autores**: no máximo duas ideias de ganho por parecer médio, uma por parecer curto. Mais do que isso transforma o parecer numa reescrita do artigo.
+4. **No tom de convite**: "Sugiro", "talvez colocar um quadro… ajude", "seria interessante". Nada de ordens. Formular como hipótese lida a partir do texto ("me parece que o material permitiria…"), e não como o artigo que o parecerista gostaria de ter lido.
+5. **Não substituir os autores**: aceitar, no máximo duas ideias de ganho por parecer médio e uma por parecer curto. Na rejeição, uma proposta principal de contributo (secção 3.4) mais as saídas de cada problema estrutural. Mais do que isso transforma o parecer numa reescrita do artigo.
 6. **Honesta**: não inventar referências, dados ou categorias. Literatura sugerida vai com os dados completos num comentário do Word para o Miguel confirmar. Se a skill `acervo-cientifico` estiver disponível, usá-la para conferir.
 7. **Sem contradição**: a ideia não pode exigir o que a crítica do mesmo parecer diz que os dados não sustentam.
 
 ### 3.3 Onde entra a ideia de ganho
 
 Depois do último problema de método e antes de "Por fim,", ou dentro do fecho de potencial ("sobretudo se vier a…"). Nunca como parágrafo de lista de sugestões.
+
+### 3.4 Quando o contributo para a Educação Matemática não está identificado
+
+Se o diagnóstico (2.1) concluir que o contributo não está dito ou não está demonstrado, o parecer deve primeiro dizer isso com franqueza e depois **propor uma ou duas hipóteses de contributo**, lidas a partir do que o manuscrito já tem. Olhar por três lentes, e usar só as que o texto sustenta:
+
+- **Conhecimento.** Que conhecimento do professor ou do formador está em jogo neste tópico matemático? Que aspetos do Conhecimento Especializado (categorias de um subdomínio, fronteiras entre subdomínios) o material permitiria discutir? Há uma distinção que o texto faz sem a nomear, e que valeria a pena tornar explícita?
+- **Tarefas.** As tarefas, os exemplos ou os problemas do texto têm potencial matemático que não é explorado? Que características (de desenho, de sequência, de exploração) justificam ser discutidas como contributo? Como se articulam com o que se diz aprender? O que se ganha com uma análise a priori e o que só uma análise dos dados dos participantes permitiria?
+- **Formação de professores.** Que implicações para a formação (inicial ou continuada) o trabalho permitiria discutir? Que tensão formativa está presente (papel do matemático e do formador de professores de matemática, relação entre o conhecimento dos professores e o dos estudantes, impacto na prática)? Que situação de formação poderia perpassar o texto e dar unidade à discussão?
+
+Formular a proposta ancorada numa passagem concreta ("o exemplo da função exponencial poderia ser o caso a partir do qual se discute…") e dizer o que o texto teria de fazer para a demonstrar (que dados, que categorias, que recorte). Se nenhuma lente der uma hipótese razoável, dizê-lo num comentário do Word ao Miguel em vez de inventar um contributo que o texto não suporta.
 
 ## 4. Voz e estilo
 
@@ -107,7 +135,7 @@ Parecer curto. Abertura que deixa claro que o texto está em condições; dois a
 Um ou dois parágrafos de apreciação que digam o que o texto traz à área, eventual sugestão menor ou ideia de continuidade; parágrafo formal.
 
 ### 5.4 Rejeitar
-Parecer médio, centrado em três ou quatro problemas estruturais que impedem a publicação na forma atual (incoerência entre o anunciado e o feito; ausência de método ou de dados que sustentem as conclusões; contributo não demonstrado). Sem listar pormenores menores. Tom contributivo: dizer o que o trabalho precisaria para vir a ser publicável, e se faz sentido reposicionar o texto (outro gênero, outro recorte). Fecho de potencial e parágrafo formal geral.
+Parecer médio, centrado em três ou quatro problemas estruturais que impedem a publicação na forma atual (incoerência entre o anunciado e o feito; ausência de método ou de dados que sustentem as conclusões; contributo não demonstrado). Sem listar pormenores menores. **A rejeição é propositiva**: cada problema estrutural traz a sua saída, e o parecer inclui um parágrafo que propõe **o que este trabalho poderia vir a ser** (secção 3.4): outro recorte, outro gênero, o contributo possível para o conhecimento, as tarefas ou a formação, e que material ou dados faltariam. A formulação da recomendação mantém-se inequívoca (o texto, nesta forma, não pode ser publicado), para a proposta não ser lida como pedido de revisão. Fecho de potencial e parágrafo formal geral.
 
 ### 5.5 Variante por itens (só se pedida)
 - Apreciação curta inicial (sem descrição do texto), terminando em "Indicam-se a seguir os aspetos que necessitam ser melhorados."
@@ -153,7 +181,7 @@ Segunda parte do documento, depois dos comentários aos autores. Formato: "Recom
 
 1. Não há frase inicial descritiva nem parágrafo-síntese final.
 2. Um problema por parágrafo; cada problema tem sugestão ancorada no texto.
-3. As ideias de ganho respeitam a secção 3.2 (no máximo duas, opcionais marcadas, sem contradizer a crítica, sem referências inventadas).
+3. O diagnóstico por secção (2.1) foi feito e o contributo para a Educação Matemática foi avaliado. O parecer é propositivo, inclusive na rejeição, e as propostas respeitam as secções 3.2 e 3.4 (ancoradas no texto, formuladas como hipótese, sem contradizer a crítica, sem referências inventadas, limites de número respeitados).
 4. Nenhum autor citado no manuscrito é nomeado fora das duas exceções.
 5. Fecho A ou B completo; parágrafo formal geral.
 6. A viragem da abertura e as frases de repertório não repetem as dos pareceres anteriores nem dos modelos.
